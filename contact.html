@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Alriz John Tubiano</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Alriz John Tubiano home">
+      <span class="logo-mark">AT</span>
+      <span>Alriz John Tubiano</span>
+    </a>
+    <details class="menu-dropdown">
+      <summary class="menu-toggle"><span class="burger-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</summary>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Practice</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </details>
+  </header>
+
+  <main>
+    <section class="page-heading contact-heading">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Let’s start a conversation.</h1>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-details">
+        <h2>Contact details</h2>
+        <address>
+          <p><strong>Address</strong><br>Tayong Oriental, Loay, Bohol, Philippines</p>
+          <p><strong>Email</strong><br><a href="mailto:alrizjohntubiano8@gmail.com">alrizjohntubiano8@gmail.com</a></p>
+          <p><strong>Phone</strong><br><a href="tel:+639569558904">+63 9569558904</a></p>
+        </address>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="topic">What would you like to discuss?</label>
+          <select id="topic" name="topic">
+            <option value="website">Website feedback</option>
+            <option value="collaboration">A collaboration</option>
+            <option value="question">A question</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button class="button" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alriz John Tubiano</p>
+  </footer>
+</body>
+</html>
